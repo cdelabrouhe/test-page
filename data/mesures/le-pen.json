@@ -1,6 +1,6 @@
 {
  "candidat": "le-pen",
- "etat_programme": "Pas de programme 2027 publié en un seul document à ce jour : positions établies par des déclarations datées (réforme des retraites présentée le 17 novembre 2026, contre-budget du 6 octobre 2026) ; certaines mesures datent du programme de 2022 (signalées).",
+ "etat_programme": "Pas de programme 2027 publié en un seul document à ce jour : positions établies par des déclarations datées (réforme des retraites présentée le 17 novembre 2026, contre-budget du 6 octobre 2026) ; certaines mesures datent du programme de 2022 (signalées). Quatre mesures relevées sur votons-2027.fr le 3 décembre (minimum vieillesse à 1 000 €, défense à 55 Md€, plan santé de 20 Md€, 100 000 logements étudiants) ont été retirées le même jour : elles reprennent mot pour mot le programme de 2022 (« 22 mesures pour 2022 »), et ne figurent ni dans le contre-budget du 6 octobre 2026 ni sur marinelepen.com.",
  "mesures": [
   {
    "id": "lp-ret",
@@ -220,58 +220,6 @@
    ],
    "fiabilite": "recensement_tiers",
    "simulable": false
-  },
-  {
-   "id": "lp-vieil",
-   "theme": "retraites",
-   "intitule": "Porter le minimum vieillesse à 1 000 € par mois et relever les petites retraites",
-   "detail": "Relevé votons-2027.fr citant rassemblementnational.fr ; la page ne date pas la mesure.",
-   "chiffres": "1 000 €/mois",
-   "sources": [
-    "votons-lepen-prog"
-   ],
-   "fiabilite": "recensement_tiers",
-   "simulable": false,
-   "divergence": "Date de la mesure non confirmée (source officielle non consultée)."
-  },
-  {
-   "id": "lp-def",
-   "theme": "defense",
-   "intitule": "Porter le budget de la défense à 55 Md€ d'ici 2027",
-   "detail": "Relevé votons-2027.fr citant rassemblementnational.fr ; la page ne date pas la mesure.",
-   "chiffres": "55 Md€",
-   "sources": [
-    "votons-lepen-prog"
-   ],
-   "fiabilite": "recensement_tiers",
-   "simulable": false,
-   "divergence": "Date de la mesure non confirmée (source officielle non consultée)."
-  },
-  {
-   "id": "lp-sante20",
-   "theme": "sante",
-   "intitule": "Plan d'urgence pour la santé de 20 Md€ : arrêt des fermetures de lits et de maternités, suppression des ARS, incitations à l'installation dans les déserts médicaux",
-   "detail": "Relevé votons-2027.fr citant rassemblementnational.fr ; la page ne date pas la mesure.",
-   "chiffres": "20 Md€",
-   "sources": [
-    "votons-lepen-prog"
-   ],
-   "fiabilite": "recensement_tiers",
-   "simulable": false,
-   "divergence": "Date de la mesure non confirmée (source officielle non consultée)."
-  },
-  {
-   "id": "lp-etud",
-   "theme": "education",
-   "intitule": "Construire 100 000 logements étudiants en cinq ans",
-   "detail": "Relevé votons-2027.fr citant rassemblementnational.fr ; la page ne date pas la mesure.",
-   "chiffres": "100 000 logements",
-   "sources": [
-    "votons-lepen-prog"
-   ],
-   "fiabilite": "recensement_tiers",
-   "simulable": false,
-   "divergence": "Date de la mesure non confirmée (source officielle non consultée)."
   }
  ],
  "verifie_le": "2026-12-03"

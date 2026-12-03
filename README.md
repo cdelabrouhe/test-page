@@ -37,8 +37,15 @@ Restent non codées, faute de paramètre publié (vérifié le 25 novembre 2026)
 
 Choix de l'utilisateur : les baisses de cotisations (Le Maire, Lisnard), le transfert vers la CSG (Villepin) et la CSG progressive (Glucksmann) restent affichés comme gains annoncés par les candidats, sans calcul au prorata du salaire, qui contredirait leurs propres chiffres.
 
+## Mises à jour du 3 décembre 2026
+- Liste des candidats (`0edd1b9`) : Lassalle passe à « déclaré », calendriers de Le Pen (audience QPC le 16 décembre) et de Tondelier (vote des adhérents du 10 au 13 décembre) corrigés, Hollande reporté à janvier.
+- Mesures (`8fdfec4`, `9ea7c30`, `0823ddf`) : revue de toutes les familles sauf « Divers ». Date de dernière revue par famille dans la clé `maj_mesures_familles` de `data/candidats.json` : les sources antérieures sont ignorées aux mises à jour suivantes.
+- Le Pen : quatre mesures relevées sur votons-2027.fr (minimum vieillesse à 1 000 €, défense à 55 Md€, plan santé de 20 Md€, 100 000 logements étudiants) retirées : elles reprennent le programme de 2022 et ne figurent ni dans le contre-budget du 6 octobre 2026 ni sur marinelepen.com. Règle : pas de mesure ancienne en attendant un programme 2027.
+- Page Méthode : la section « Ce qui n'est pas couvert » ne dit plus que la flat tax et l'ISF/IFI ne sont pas chiffrés.
+- Tests : 79 (moteur), 19 (formulaire), 29 (évaluations).
+
 ## Publication
-GitHub Pages (dépôt public, branche `main`, racine) et copie privée sur un artifact claude.ai.
+GitHub Pages (dépôt public, branche `main`, racine). Le dépôt est la seule référence : la copie artifact claude.ai a été supprimée le 3 décembre 2026.
 
 ## Points à garder en tête pour une nouvelle session
 - **Pas de mise à jour automatique.** L'utilisateur lance lui-même le skill `maj-candidats-2027` pour mettre à jour la liste des candidats ; ne pas créer de tâche planifiée pour cela.
