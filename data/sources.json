@@ -1286,5 +1286,33 @@
   "media": "Europe 1",
   "date": "",
   "url": "https://www.europe1.fr/node/968532"
+ },
+ {
+  "id": "ps-lepen-ret-1711",
+  "titre": "Présidentielle 2027 : que contient la réforme des retraites présentée par Marine Le Pen ?",
+  "media": "Public Sénat",
+  "date": "2026-11-17",
+  "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-que-contient-la-reforme-des-retraites-presentee-par-marine-le-pen"
+ },
+ {
+  "id": "euronews-lepen-ret",
+  "titre": "Dose de capitalisation, départ de 60 à 62 ans : Marine Le Pen dévoile sa réforme des retraites",
+  "media": "Euronews",
+  "date": "2026-11-17",
+  "url": "https://fr.euronews.com/2026/11/17/dose-de-capitalisation-depart-de-60-a-62-ans-marine-le-pen-devoile-sa-reforme-des-retraite"
+ },
+ {
+  "id": "votons-lepen-prog",
+  "titre": "Programme de Marine Le Pen (relevé des mesures du RN)",
+  "media": "votons-2027.fr",
+  "date": "2026-12-03",
+  "url": "https://votons-2027.fr/candidats/le-pen/programme"
+ },
+ {
+  "id": "dette-reconquete",
+  "titre": "Présidentielle 2027 : Reconquête, mesures et chiffrage",
+  "media": "Dette de la France",
+  "date": "2026-12-03",
+  "url": "https://dettedelafrance.fr/presidentielle-2027/reconquete"
  }
 ]

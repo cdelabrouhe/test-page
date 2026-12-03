@@ -1,14 +1,16 @@
 {
  "candidat": "le-pen",
- "etat_programme": "Pas de programme 2027 publié en un seul document à ce jour : positions établies par des déclarations dates et un contre-budget ; certaines mesures datent du programme de 2022 (signalées).",
+ "etat_programme": "Pas de programme 2027 publié en un seul document à ce jour : positions établies par des déclarations datées (réforme des retraites présentée le 17 novembre 2026, contre-budget du 6 octobre 2026) ; certaines mesures datent du programme de 2022 (signalées).",
  "mesures": [
   {
    "id": "lp-ret",
    "theme": "retraites",
-   "intitule": "Abroger la réforme au 1er janvier 2028 : âge légal 62 ans avec 42 ans de cotisation ; départ à 60 ans avec 160 trimestres pour un premier emploi avant 20 ans",
-   "detail": "Réforme soumise à référendum s'il n'y a pas de majorité absolue à l'Assemblée. Coût estimé par le RN : 10,1 Md€.",
-   "chiffres": "62 ans / 42 ans ; 60 ans / 160 trimestres ; 10,1 Md€",
+   "intitule": "Abroger la réforme au 1er janvier 2028 : départ entre 60 et 62 ans selon l'âge du premier emploi stable (40 à 42 annuités, 160 à 168 trimestres), taux plein à 67 ans maintenu",
+   "detail": "Réforme présentée le 17 novembre 2026. Cinq catégories selon l'âge du premier emploi stable (avant 20 ans, 20-21, 21-22, 22-23, après 23 ans) ; conditions des paliers intermédiaires non détaillées. Décote portée à 5 % par trimestre manquant (plafond 50 %) ; un trimestre validé dès un mi-temps, sans critère de salaire ; 8 trimestres pour les femmes à chaque enfant ; indexation de toutes les pensions pendant cinq ans. Financement annoncé : moitié des excédents de l'Unédic, suspension de l'APA et de l'Aspa au-delà de 3 000 € de pension. Référendum non exclu en l'absence de majorité absolue. Le simulateur reprend les deux cas extrêmes (62 ans / 42 ans ; 60 ans / 160 trimestres).",
+   "chiffres": "60 à 62 ans ; 160 à 168 trimestres ; coût brut 18,6 Md€ ; coût net 10,1 Md€ en 2032",
    "sources": [
+    "ps-lepen-ret-1711",
+    "euronews-lepen-ret",
     "baro-lepen",
     "repere-lepen",
     "e2027-lepen"
@@ -21,15 +23,17 @@
     "depart_anticipe_age": 60,
     "depart_anticipe_trimestres": 160
    },
-   "divergence": "Un autre recensement parle d'un âge légal entre 60 et 62 ans selon l'âge d'entrée dans la vie active, avec 40 à 42 annuités."
+   "divergence": "Coût net de 10,1 Md€ en 2032 selon Euronews ; Public Sénat annonce un solde positif de 4,7 Md€ en 2032 grâce aux recettes affectées (Unédic, APA, Aspa). Les paliers intermédiaires entre 60 et 62 ans ne sont pas détaillés."
   },
   {
    "id": "lp-capi",
    "theme": "retraites",
-   "intitule": "Pilier de capitalisation obligatoire pour tous les actifs, alimenté par au moins 12 Md€ par an redirigés",
-   "detail": "Retraites maintenues indexées sur l'inflation ; minimum vieillesse à 1 000 € selon un autre relevé.",
-   "chiffres": "≥ 12 Md€/an",
+   "intitule": "Pilier de capitalisation obligatoire pour les actifs de moins de 52 ans au 1er janvier 2028, géré par la Caisse des dépôts",
+   "detail": "Fonds d'environ 900 Md€ « en une génération », alimenté par un flux d'au moins 12 Md€ par an issu du 1 % logement, du FNAL et de la moitié de la formation professionnelle. Rendement annoncé de 4 à 6 % ; capital promis de « plusieurs dizaines de milliers d'euros » au départ (environ 81 000 € pour une carrière commençant en 2028 selon Jordan Bardella). Mécanisme précis non détaillé.",
+   "chiffres": "900 Md€ ; ≥ 12 Md€/an ; 4 à 6 %",
    "sources": [
+    "euronews-lepen-ret",
+    "ps-lepen-ret-1711",
     "baro-lepen",
     "votons-lepen-ret"
    ],
@@ -171,10 +175,11 @@
    "id": "lp-ener",
    "theme": "environnement",
    "intitule": "Arrêter les subventions aux éoliennes et panneaux solaires intermittents ; relancer nucléaire et hydroélectricité",
-   "detail": null,
+   "detail": "Restitution de 5 Md€ de subventions aux ménages, arrêt des projets éoliens et démantèlement progressif des parcs existants (relevé votons-2027, non daté).",
    "chiffres": null,
    "sources": [
-    "baro-lepen"
+    "baro-lepen",
+    "votons-lepen-prog"
    ],
    "fiabilite": "presse",
    "simulable": false
@@ -215,7 +220,59 @@
    ],
    "fiabilite": "recensement_tiers",
    "simulable": false
+  },
+  {
+   "id": "lp-vieil",
+   "theme": "retraites",
+   "intitule": "Porter le minimum vieillesse à 1 000 € par mois et relever les petites retraites",
+   "detail": "Relevé votons-2027.fr citant rassemblementnational.fr ; la page ne date pas la mesure.",
+   "chiffres": "1 000 €/mois",
+   "sources": [
+    "votons-lepen-prog"
+   ],
+   "fiabilite": "recensement_tiers",
+   "simulable": false,
+   "divergence": "Date de la mesure non confirmée (source officielle non consultée)."
+  },
+  {
+   "id": "lp-def",
+   "theme": "defense",
+   "intitule": "Porter le budget de la défense à 55 Md€ d'ici 2027",
+   "detail": "Relevé votons-2027.fr citant rassemblementnational.fr ; la page ne date pas la mesure.",
+   "chiffres": "55 Md€",
+   "sources": [
+    "votons-lepen-prog"
+   ],
+   "fiabilite": "recensement_tiers",
+   "simulable": false,
+   "divergence": "Date de la mesure non confirmée (source officielle non consultée)."
+  },
+  {
+   "id": "lp-sante20",
+   "theme": "sante",
+   "intitule": "Plan d'urgence pour la santé de 20 Md€ : arrêt des fermetures de lits et de maternités, suppression des ARS, incitations à l'installation dans les déserts médicaux",
+   "detail": "Relevé votons-2027.fr citant rassemblementnational.fr ; la page ne date pas la mesure.",
+   "chiffres": "20 Md€",
+   "sources": [
+    "votons-lepen-prog"
+   ],
+   "fiabilite": "recensement_tiers",
+   "simulable": false,
+   "divergence": "Date de la mesure non confirmée (source officielle non consultée)."
+  },
+  {
+   "id": "lp-etud",
+   "theme": "education",
+   "intitule": "Construire 100 000 logements étudiants en cinq ans",
+   "detail": "Relevé votons-2027.fr citant rassemblementnational.fr ; la page ne date pas la mesure.",
+   "chiffres": "100 000 logements",
+   "sources": [
+    "votons-lepen-prog"
+   ],
+   "fiabilite": "recensement_tiers",
+   "simulable": false,
+   "divergence": "Date de la mesure non confirmée (source officielle non consultée)."
   }
  ],
- "verifie_le": "2026-11-25"
+ "verifie_le": "2026-12-03"
 }
