@@ -952,5 +952,15 @@
   "souverainiste": "Souverainistes",
   "divers": "Divers"
  },
+ "maj_mesures_familles": {
+  "extreme_gauche": "2026-11-25",
+  "gauche": "2026-11-25",
+  "ecologiste": "2026-11-25",
+  "centre": "2026-11-25",
+  "droite": "2026-11-25",
+  "extreme_droite": "2026-12-03",
+  "souverainiste": "2026-11-25",
+  "divers": "2026-11-25"
+ },
  "note_familles": "Classement par étiquette de parti ou de mouvement, d'après les familles usuelles (nuances du ministère de l'Intérieur) et, pour les petits candidats, le libellé du site votons-2027.fr : il décrit l'appartenance partisane, pas le contenu des programmes. « Souverainistes » regroupe les candidats qui se définissent d'abord par la défense de la souveraineté nationale (Asselineau, Dupont-Aignan, Philippot, Villiers) ; cette famille n'a pas de place sur l'axe gauche-droite. « Divers » regroupe les candidats sans étiquette ou « ni droite ni gauche » (Riner, Polony) et ceux dont aucune source fiable ne donne le positionnement. Les sources divergent parfois : un rattachement peut être discuté et ne vaut pas jugement."
 }
