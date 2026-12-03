@@ -248,8 +248,11 @@
     "lcp-melenchon-prog"
    ],
    "fiabilite": "presse",
-   "simulable": false,
-   "divergence": "Le budget du 14 octobre chiffre les successions à 20 Md€, mais le livre-programme ne reprend pas le barème de l'amendement (seuil de 550 000 €)."
+   "simulable": true,
+   "divergence": "Le budget du 14 octobre chiffre les successions à 20 Md€, mais le livre-programme ne reprend pas le barème de l'amendement (seuil de 550 000 €).",
+   "parametres": {
+    "exoneration_totale_succession_eur": 150000
+   }
   },
   {
    "id": "mel-epargne",

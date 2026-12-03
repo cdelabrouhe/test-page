@@ -24,6 +24,9 @@ t('Le Pen -30 ans',()=>{const r=E.effetIR({...p,anneeNaissance:2000,salaireNetMe
 t('capital naissance Dupont-Aignan',()=>assert.strictEqual(E.effetFamille({...p,naissances:2},M('dupont-aignan')).valeurUnique,20000));
 t('APL Mélenchon',()=>assert.strictEqual(E.effetLogement({...p,aplMensuelle:200},M('melenchon')).valeurMensuelle,20));
 t('notaire Philippe <35 ans',()=>assert.strictEqual(E.effetLogement({...p,anneeNaissance:1995,prixAchat:200000},M('philippe')).valeurUnique,15000));
+t('succession Mélenchon 140 000 € : exonérée',()=>{const r=E.effetPatrimoine({...p,heritage:140000},M('melenchon'));assert.strictEqual(r.statut,'calcule');assert.strictEqual(r.valeurUnique,6194)});
+t('succession Mélenchon 80 000 € : sous l\'abattement actuel',()=>{const r=E.effetPatrimoine({...p,heritage:80000},M('melenchon'));assert.strictEqual(r.valeurUnique,0)});
+t('succession Mélenchon 600 000 € : indication, non calculé',()=>{const r=E.effetPatrimoine({...p,heritage:600000},M('melenchon'));assert.strictEqual(r.statut,'indication');assert(/non calculé/.test(r.message))});
 t('succession Villepin 600 000 €',()=>{const r=E.effetPatrimoine({...p,heritage:600000},M('villepin'));assert.strictEqual(r.statut,'calcule');assert.strictEqual(r.valeurUnique,98194)});
 t('ISF indication',()=>assert.strictEqual(E.effetPatrimoine({...p,patrimoine:2000000},M('tondelier')).statut,'indication'));
 t('plafond QF 3000 (Dupont-Aignan)',()=>{const r=E.effetIR({...p,couple:true,salaireNetMensuel:7000,salaireConjointNetMensuel:3000,enfants:3},M('dupont-aignan'));assert.strictEqual(r.valeurAnnuelle,4604)});

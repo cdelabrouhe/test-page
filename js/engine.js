@@ -380,7 +380,7 @@
   function effetPatrimoine(p, ms) {
     const succ = first(ms, 'exoneration_succession_ligne_directe_eur'), isfAny = first(ms, 'isf_retabli'), herit = first(ms, 'seuil_heritage_meur');
     const isf16 = flat(ms, 'bareme_2016')[0] || null, pv = first(ms, 'taux_max_plus_values'), don = first(ms, 'abattement_donation_supp');
-    const donLP = first(ms, 'abattement_donation'), contrib = first(ms, 'contribution_pct'), plaf = first(ms, 'plafond_heritage_meur');
+    const donLP = first(ms, 'abattement_donation'), contrib = first(ms, 'contribution_pct'), plaf = first(ms, 'plafond_heritage_meur'), exo = first(ms, 'exoneration_totale_succession_eur');
     const src = [], hyp = [], lignes = [], ind = []; let unique = 0, annuel = 0;
     const eurs = n => Math.round(n).toLocaleString('fr-FR');
     if (succ && p.heritage > 0) {
@@ -389,6 +389,17 @@
       unique += g; src.push(succ.m.id);
       hyp.push('Part reçue en ligne directe, abattement actuel de 100 000 €. La mesure est lue comme un abattement de ' + eurs(succ.v) + ' € par héritier.');
       lignes.push(g > 0 ? 'Droits de succession ramenés de ' + eurs(act) + ' € à ' + eurs(cand) + ' €' : 'Pas d\'effet : ton héritage reste sous le seuil.');
+    }
+    if (exo && p.heritage > 0) {
+      src.push(exo.m.id);
+      if (p.heritage <= exo.v) {
+        const act = progressif(Math.max(0, p.heritage - REF.succession.abattementLigneDirecte), REF.succession.bareme);
+        unique += act;
+        lignes.push(act > 0 ? 'Succession exonérée : ' + eurs(act) + ' € de droits en moins' : 'Pas d\'effet : ton héritage reste sous l\'abattement actuel de ' + eurs(REF.succession.abattementLigneDirecte) + ' €.');
+        hyp.push('Part reçue en ligne directe, abattement actuel de ' + eurs(REF.succession.abattementLigneDirecte) + ' €. La mesure est lue comme une exonération totale des successions inférieures à ' + eurs(exo.v) + ' €. Le cumul des dons et des héritages reçus au cours de la vie n\'est pas pris en compte.');
+      } else {
+        ind.push('Successions inférieures à ' + eurs(exo.v) + ' € exonérées : ton héritage de ' + eurs(p.heritage) + ' € dépasse ce seuil, et le barème applicable au-dessus n\'est pas publié' + (exo.m.divergence ? ' (les sources divergent : un amendement parle d\'un seuil de 550 000 €)' : '') + ', donc non calculé.');
+      }
     }
     if (isf16 && p.patrimoine > 0) {
       src.push(isf16.m.id);
