@@ -1,7 +1,7 @@
 {
  "candidat": "tondelier",
  "etat_programme": "Projet 2027 des Écologistes (292 mesures selon la source, dont 48 « phares »). 22 mesures relevées ici : les mesures « phare » et chiffrées de sept pages thématiques. Le document officiel n'a pas pu être vérifié directement.",
- "verifie_le": "2026-11-25",
+ "verifie_le": "2026-12-03",
  "mesures": [
   {
    "id": "ton-smic",
@@ -302,6 +302,18 @@
     "v27-ton-autres"
    ],
    "fiabilite": "recensement_tiers",
+   "simulable": false
+  },
+  {
+   "id": "ton-sante-env",
+   "theme": "sante",
+   "intitule": "Santé environnementale : sortie des pesticides de synthèse et engrais azotés d'ici 2050 ; interdiction des aliments ultratransformés dans les cantines et de la publicité pour les produits trop sucrés ou salés avant 21 h ; interdiction des perturbateurs endocriniens, PFAS et substances CMR dans les produits du quotidien",
+   "detail": "Fonds national de dépollution financé par les industries polluantes, TVA verte, régies publiques de l'eau, stratégie « 300/30/3 » (espace vert à 300 m, 30 % de feuillage, trois arbres visibles). Présenté le 30 mai 2026 ; aucun montant précisé.",
+   "chiffres": "2050 ; 300 m / 30 % / 3 arbres",
+   "sources": [
+    "info-ton-sante"
+   ],
+   "fiabilite": "presse",
    "simulable": false
   }
  ]

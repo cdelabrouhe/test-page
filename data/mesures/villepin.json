@@ -87,13 +87,14 @@
    "id": "vil-ret",
    "theme": "retraites",
    "intitule": "Retraite en trois étages obligatoires, par points, sans âge légal mais avec une durée de cotisation ; gestion confiée aux partenaires sociaux après un an de négociation",
-   "detail": "Autoroutes : leurs bénéfices seraient affectés aux retraites ; épargne publique à rendement fixe avec 15 Md€ de versements annuels visés.",
+   "detail": "Autoroutes : leurs bénéfices seraient affectés aux retraites ; épargne publique à rendement fixe avec 15 Md€ de versements annuels visés. Calendrier : pas de réforme « toute crue » ; commission d'experts et de citoyens, conférence sociale, convention citoyenne, débat parlementaire jusqu'en avril 2028 puis référendum.",
    "chiffres": "15 Md€/an (épargne publique)",
    "sources": [
     "vill-prog",
     "isoloir-villepin",
     "m442-villepin",
-    "capital-villepin"
+    "capital-villepin",
+    "lcp-vil-258"
    ],
    "fiabilite": "programme_officiel",
    "simulable": true,
@@ -223,5 +224,5 @@
    "simulable": false
   }
  ],
- "verifie_le": "2026-11-25"
+ "verifie_le": "2026-12-03"
 }

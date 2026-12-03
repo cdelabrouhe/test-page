@@ -1314,5 +1314,61 @@
   "media": "Dette de la France",
   "date": "2026-12-03",
   "url": "https://dettedelafrance.fr/presidentielle-2027/reconquete"
+ },
+ {
+  "id": "lec-mel-9727",
+  "titre": "Programme de Mélenchon : ce qui changerait pour votre salaire, vos impôts et votre retraite",
+  "media": "L'Essentiel de l'éco",
+  "date": "2026-11",
+  "url": "https://lessentieldeleco.fr/9727-programme-de-melenchon-ce-qui-changerait-pour-votre-salaire-vos-impots-et-votre-retraite/"
+ },
+ {
+  "id": "ap-mel-pi",
+  "titre": "Jean-Luc Mélenchon promet aux fonctionnaires une augmentation de 10 % du point d'indice",
+  "media": "Acteurs publics",
+  "date": "2026-10-15",
+  "url": "https://acteurspublics.fr/articles/jean-luc-melenchon-promet-aux-fonctionnaires-une-augmentation-de-10-du-point-dindice/"
+ },
+ {
+  "id": "lec-mel-epargne",
+  "titre": "Mélenchon veut contrôler l'épargne des Français",
+  "media": "L'Essentiel de l'éco",
+  "date": "2026-11",
+  "url": "https://lessentieldeleco.fr/9362-melenchon-epargne/"
+ },
+ {
+  "id": "ps-ret-const",
+  "titre": "Présidentielle 2027 : Bruno Retailleau veut « renverser la table » avec une profonde réforme constitutionnelle",
+  "media": "Public Sénat",
+  "date": "2026-09-03",
+  "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-bruno-retailleau-veut-renverser-la-table-avec-une-profonde-reforme-constitutionnelle"
+ },
+ {
+  "id": "lcp-ret-197",
+  "titre": "Face à une France « quasiment en faillite », Bruno Retailleau présente un plan d'économies de 197 milliards d'euros sur cinq ans",
+  "media": "LCP",
+  "date": "2026-10-12",
+  "url": "https://lcp.fr/index%2ephp/actualites/face-a-une-france-quasiment-en-faillite-bruno-retailleau-presente-un-plan-d-economies-de"
+ },
+ {
+  "id": "ps-ret-197",
+  "titre": "Présidentielle 2027 : Bruno Retailleau s'engage sur un plan d'économies de près de 200 milliards d'euros, s'il est élu",
+  "media": "Public Sénat",
+  "date": "2026-10-12",
+  "url": "https://www.publicsenat.fr/actualites/economie/presidentielle-2027-bruno-retailleau-sengage-sur-un-plan-deconomies-de-pres-de-200-milliards-deuros-sil-est-elu"
+ },
+ {
+  "id": "info-ton-sante",
+  "titre": "Présidentielle : Tondelier dévoile ses mesures pour la santé environnementale",
+  "media": "L'Info durable",
+  "date": "2026-05-30",
+  "url": "https://www.linfodurable.fr/presidentielle-tondelier-devoile-ses-mesures-pour-la-sante-environnementale-56752"
+ },
+ {
+  "id": "lcp-vil-258",
+  "titre": "Présidentielle 2027 : que retenir des 258 propositions du programme de Dominique de Villepin ?",
+  "media": "LCP",
+  "date": "2026-11-20",
+  "url": "https://lcp.fr/actualites/presidentielle-2027-que-retenir-des-258-propositions-du-programme-de-dominique-de"
  }
 ]

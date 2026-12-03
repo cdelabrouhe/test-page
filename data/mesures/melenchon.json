@@ -29,7 +29,8 @@
    "chiffres": "60 ans ; 40 annuités ; 9 Md€ (2027)",
    "sources": [
     "lac-site",
-    "lac-retraites"
+    "lac-retraites",
+    "lec-mel-9727"
    ],
    "fiabilite": "programme_officiel",
    "simulable": true,
@@ -37,7 +38,8 @@
     "age_legal": 60,
     "duree_cotisation_annees": 40,
     "abrogation_reforme_2023": true
-   }
+   },
+   "divergence": "Le site et la presse n'attribuent pas le même périmètre aux 9 Md€ : retour à 62 ans (L'Essentiel de l'éco) ou retraite à 60 ans (site du programme). La retraite à 60 ans n'a ni date ni coût dans les documents consultés."
   },
   {
    "id": "mel-35h",
@@ -227,11 +229,101 @@
    "chiffres": "106,4 Md€ / 81,7 Md€",
    "sources": [
     "lac-site",
-    "lemag-melenchon"
+    "lemag-melenchon",
+    "lec-mel-9727",
+    "ap-mel-pi"
    ],
    "fiabilite": "programme_officiel",
+   "simulable": false,
+   "divergence": "Les économistes interrogés (OFCE, EHESS) jugent les recettes surestimées (L'Essentiel de l'éco). LFI renvoie le chiffrage complet au début de 2027. Le budget du 14 octobre prévoit aussi une hausse de 10 % du point d'indice (17 Md€), 10 000 postes dans l'Éducation nationale et 3 Md€ pour les hôpitaux."
+  },
+  {
+   "id": "mel-succ",
+   "theme": "fiscalite-menages",
+   "intitule": "Exonérer les successions inférieures à 150 000 € ; cumuler dons et héritages reçus au cours de la vie ; flat tax supprimée (9 Md€ attendus)",
+   "detail": "Chiffrage du budget LFI : 20 Md€ la première année pour les successions. Cinq logements transmissibles au maximum.",
+   "chiffres": "150 000 € ; 20 Md€ ; 9 Md€ (flat tax)",
+   "sources": [
+    "lec-mel-9727",
+    "lcp-melenchon-prog"
+   ],
+   "fiabilite": "presse",
+   "simulable": false,
+   "divergence": "Le budget du 14 octobre chiffre les successions à 20 Md€, mais le livre-programme ne reprend pas le barème de l'amendement (seuil de 550 000 €)."
+  },
+  {
+   "id": "mel-epargne",
+   "theme": "finances-publiques",
+   "intitule": "Supprimer les avantages fiscaux de l'épargne placée à l'étranger ; dépôt de garantie des investisseurs étrangers ; fin de la cotation continue ; Bpifrance en banque publique (100 à 200 Md€ d'investissement par an)",
+   "detail": null,
+   "chiffres": "100 → 200 Md€/an",
+   "sources": [
+    "lec-mel-epargne"
+   ],
+   "fiabilite": "presse",
+   "simulable": false
+  },
+  {
+   "id": "mel-soc",
+   "theme": "travail",
+   "intitule": "Arrêts maladie indemnisés à 100 % sans jour de carence ; 6e semaine de congés payés ; abrogation des réformes de l'assurance chômage et de la loi France Travail",
+   "detail": null,
+   "chiffres": "3 Md€ (assurance chômage)",
+   "sources": [
+    "lec-mel-9727"
+   ],
+   "fiabilite": "presse",
+   "simulable": false
+  },
+  {
+   "id": "mel-gazole",
+   "theme": "fiscalite-menages",
+   "intitule": "Gazole ramené à 1,70 €/L par décret ; meublés de tourisme limités à 60 jours par an",
+   "detail": null,
+   "chiffres": "1,70 €/L ; 60 jours",
+   "sources": [
+    "lec-mel-9727"
+   ],
+   "fiabilite": "presse",
+   "simulable": false,
+   "divergence": "Gazole à 2,123 €/L au 13 novembre ; coût non chiffré."
+  },
+  {
+   "id": "mel-clim",
+   "theme": "environnement",
+   "intitule": "Baisse de 65 % des émissions de gaz à effet de serre d'ici 2033 ; 100 % d'énergies renouvelables au plus tard en 2060 ; interdiction des vols de nuit dans les aéroports français",
+   "detail": null,
+   "chiffres": "-65 % (2033) ; 100 % (2060)",
+   "sources": [
+    "lcp-melenchon-prog"
+   ],
+   "fiabilite": "presse",
+   "simulable": false
+  },
+  {
+   "id": "mel-bce",
+   "theme": "europe",
+   "intitule": "Modifier les traités et le statut de la BCE pour qu'elle achète de la dette publique sans passer par les banques privées ; interdire la revente de la dette qu'elle détient ; moratoire sur la libre circulation des biens et capitaux et les accords de libre-échange",
+   "detail": null,
+   "chiffres": null,
+   "sources": [
+    "lcp-melenchon-prog"
+   ],
+   "fiabilite": "presse",
+   "simulable": false
+  },
+  {
+   "id": "mel-otan",
+   "theme": "defense",
+   "intitule": "Sortie immédiate du commandement intégré de l'OTAN puis sortie progressive de l'organisation ; refus des 5 % du PIB de dépenses de défense demandés par les États-Unis",
+   "detail": null,
+   "chiffres": "5 % du PIB (refusé)",
+   "sources": [
+    "lcp-melenchon-prog"
+   ],
+   "fiabilite": "presse",
    "simulable": false
   }
  ],
- "verifie_le": "2026-11-25"
+ "verifie_le": "2026-12-03"
 }

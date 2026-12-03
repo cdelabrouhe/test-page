@@ -234,7 +234,33 @@
    ],
    "fiabilite": "programme_officiel",
    "simulable": false
+  },
+  {
+   "id": "ret-eco",
+   "theme": "finances-publiques",
+   "intitule": "Plan d'économies de 197 Md€ jusqu'en 2032 : déficit sous 3 % du PIB en 2031, 2,2 % en 2032",
+   "detail": "État 96 Md€ (400 000 départs en retraite de fonctionnaires non remplacés, suppression d'agences) ; social 91 Md€ (42 Md€ retraites, 4 Md€ arrêts maladie, 10 Md€ immigration) ; collectivités 10 Md€. Une partie est rendue aux Français : baisse de cotisations et de la facture d'électricité (ménages), suppression des impôts de production (entreprises).",
+   "chiffres": "197 Md€ ; < 3 % (2031)",
+   "sources": [
+    "lcp-ret-197",
+    "ps-ret-197"
+   ],
+   "fiabilite": "presse",
+   "simulable": false,
+   "divergence": "Montant rendu aux Français : 51 Md€ (21 pour les ménages, 30 pour les entreprises) selon LCP, 56 Md€ selon Public Sénat. Chiffres du candidat, non vérifiés."
+  },
+  {
+   "id": "ret-const",
+   "theme": "institutions",
+   "intitule": "Révision constitutionnelle soumise à référendum à la rentrée 2027 : « charte de l'ordre républicain » (sécurité, laïcité, nationalité, immigration), référendum élargi à tout le domaine de la loi, « bouclier constitutionnel » donnant la primauté au droit national dans certains domaines",
+   "detail": "Seuil du référendum d'initiative partagée abaissé d'environ 5 à 2,5 millions de signatures ; possibilité de soumettre à référendum ou au Congrès une disposition censurée par le Conseil constitutionnel ; peines minimales, plafonds migratoires, assimilation renforcée pour la nationalité.",
+   "chiffres": "2,5 millions de signatures",
+   "sources": [
+    "ps-ret-const"
+   ],
+   "fiabilite": "presse",
+   "simulable": false
   }
  ],
- "verifie_le": "2026-11-25"
+ "verifie_le": "2026-12-03"
 }
