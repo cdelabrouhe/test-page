@@ -1,5 +1,5 @@
 {
- "verifie_le": "2026-11-25",
+ "verifie_le": "2026-12-03",
  "avertissement": "Liste provisoire : aucune candidature n'est officielle avant la publication de la liste par le Conseil constitutionnel, une fois les 500 parrainages réunis.",
  "regles_inclusion": {
   "traites": "Tous les candidats déclarés (y compris sous condition) et les pressentis : programme collecté et intégré au simulateur, notamment pour éclairer le vote aux primaires.",
@@ -16,17 +16,19 @@
  "calendrier": [
   {
    "date": "2026-12-13",
-   "libelle": "Vote des adhérents des Écologistes sur la candidature de Marine Tondelier",
+   "libelle": "Fin du vote des adhérents des Écologistes (10 au 13 décembre) : candidature de Marine Tondelier ou ralliement à un autre candidat de gauche",
    "sources": [
-    "ps-declares",
-    "lcp-1110"
+    "ps-ecolos-vote",
+    "lcp-ecolos-vote",
+    "lcp-0112"
    ]
   },
   {
    "date": "2026-12-16",
-   "libelle": "Décision attendue de la Cour de cassation sur le pourvoi de Marine Le Pen (date citée par LCP)",
+   "libelle": "Audience de la Cour de cassation sur les QPC de Marine Le Pen ; décision sur le pourvoi attendue au plus tard début avril 2027",
    "sources": [
-    "lcp-1110"
+    "actujur-lepen",
+    "e1-lepen-avril"
    ]
   },
   {
@@ -343,12 +345,13 @@
    "id": "lassalle",
    "nom": "Jean Lassalle",
    "parti": "Résistons !",
-   "statut": "sous_condition",
+   "statut": "declare",
    "date_annonce": "2026-07",
-   "precision": "Candidature conditionnelle évoquée en juillet 2026.",
+   "precision": "Candidature annoncée selon LCP (1er décembre 2026) ; une candidature conditionnelle avait été évoquée en juillet 2026.",
    "sources": [
     "r2027",
-    "francevote"
+    "francevote",
+    "lcp-0112"
    ],
    "force": false,
    "traite": true,
@@ -361,10 +364,12 @@
    "statut": "sous_condition",
    "date_annonce": "2026-07-07",
    "precision": "Annoncée après sa condamnation en appel ; pourvoi en cassation en cours.",
-   "processus": "Décision de la Cour de cassation attendue",
+   "processus": "Audience de la Cour de cassation le 16 décembre 2026 (QPC) ; décision sur le pourvoi attendue au plus tard début avril 2027",
    "sources": [
     "ps-decompte",
-    "lcp-1110"
+    "lcp-1110",
+    "actujur-lepen",
+    "e1-lepen-avril"
    ],
    "force": true,
    "traite": true,
@@ -619,11 +624,14 @@
    "parti": "Les Écologistes",
    "statut": "declare",
    "date_annonce": "2025-10-22",
-   "precision": null,
-   "processus": "Vote des adhérents le 13 décembre 2026",
+   "precision": "LCP la classe parmi les candidatures sous conditions dans l'attente de ce vote ; elle conserve officiellement l'investiture jusqu'au scrutin.",
+   "processus": "Vote des adhérents du 10 au 13 décembre 2026 : candidature de Marine Tondelier ou ralliement à un candidat d'une autre formation de gauche",
    "sources": [
     "francevote",
-    "ps-declares"
+    "ps-declares",
+    "lcp-0112",
+    "ps-ecolos-vote",
+    "lcp-ecolos-vote"
    ],
    "force": false,
    "traite": true,
@@ -722,10 +730,11 @@
    "parti": "Parti socialiste",
    "statut": "pressenti",
    "date_annonce": null,
-   "precision": "Décision annoncée pour décembre ou janvier.",
+   "precision": "Décision reportée à janvier selon LCP (1er décembre 2026) ; il avait indiqué décembre.",
    "sources": [
     "lcp-1110",
-    "francevote"
+    "francevote",
+    "lcp-0112"
    ],
    "force": false,
    "traite": true,

@@ -1251,5 +1251,40 @@
   "media": "SeLoger",
   "date": "2026",
   "url": "https://edito.seloger.com/conseils-d-experts/louer/encadrement-loyers-dispositif-pourrait-etre-prolonge-de-deux-ans-article_3"
+ },
+ {
+  "id": "lcp-0112",
+  "titre": "Présidentielle 2027 : la liste des candidats déclarés et potentiels (mise à jour du 1er décembre)",
+  "media": "LCP",
+  "date": "2026-12-01",
+  "url": "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932"
+ },
+ {
+  "id": "ps-ecolos-vote",
+  "titre": "Présidentielle 2027 : les Écologistes reportent l'heure du choix à décembre, Marine Tondelier toujours en lice",
+  "media": "Public Sénat",
+  "date": "2026-09-21",
+  "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-les-ecologistes-reportent-lheure-du-choix-a-decembre-marine-tondelier-toujours-en-lice"
+ },
+ {
+  "id": "lcp-ecolos-vote",
+  "titre": "Candidature à la présidentielle : pas de choix définitif des Écologistes avant la mi-décembre",
+  "media": "LCP",
+  "date": "2026-09-21",
+  "url": "https://lcp.fr/actualites/candidature-a-la-presidentielle-pas-de-choix-definitif-des-ecologistes-avant-la-mi"
+ },
+ {
+  "id": "actujur-lepen",
+  "titre": "Situation judiciaire de Marine Le Pen : lorsque les avis des plus hauts magistrats divergent",
+  "media": "Actu-Juridique",
+  "date": "",
+  "url": "https://www.actu-juridique.fr/professions/situation-judiciaire-de-marine-le-pen-lorsque-les-avis-des-plus-hauts-magistrats-divergent/"
+ },
+ {
+  "id": "e1-lepen-avril",
+  "titre": "Marine Le Pen : la Cour de cassation « pourrait » se prononcer « au plus tard début avril 2027 »",
+  "media": "Europe 1",
+  "date": "",
+  "url": "https://www.europe1.fr/node/968532"
  }
 ]
