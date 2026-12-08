@@ -220,7 +220,20 @@
    ],
    "fiabilite": "recensement_tiers",
    "simulable": false
+  },
+  {
+   "id": "lp-ia",
+   "theme": "autres",
+   "intitule": "IA et numérique : gains de productivité dans la fonction publique sans licenciements forcés ; technologie européenne souveraine et préférence européenne ; fin de l'« inflation normative » et du principe de précaution",
+   "detail": "Débat BFMTV du 4 décembre 2026. Elle affirme que 80 % des licences bureautiques de l'État sont américaines. Aucun chiffre d'effectifs.",
+   "chiffres": null,
+   "sources": [
+    "lcp-ia-debat"
+   ],
+   "fiabilite": "presse",
+   "simulable": false,
+   "divergence": null
   }
  ],
- "verifie_le": "2026-12-03"
+ "verifie_le": "2026-12-08"
 }

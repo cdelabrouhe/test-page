@@ -260,7 +260,33 @@
    ],
    "fiabilite": "presse",
    "simulable": false
+  },
+  {
+   "id": "ret-ia",
+   "theme": "finances-publiques",
+   "intitule": "IA et fonction publique : environ 300 000 postes « économisés » (150 000 redéployés sur le terrain, 150 000 non remplacés après départ en retraite) ; dérogations de 2 à 3 ans à l'AI Act et au RGPD ; retirer le principe de précaution de la Charte de l'environnement",
+   "detail": "Débat BFMTV du 4 décembre 2026 (LCP).",
+   "chiffres": "300 000 postes ; 150 000 + 150 000",
+   "sources": [
+    "lcp-ia-debat"
+   ],
+   "fiabilite": "presse",
+   "simulable": false,
+   "divergence": "La fiche ret-eco prévoit 400 000 départs de fonctionnaires non remplacés ; le périmètre des 150 000 du débat n'est pas précisé."
+  },
+  {
+   "id": "ret-eur",
+   "theme": "europe",
+   "intitule": "Europe : primauté de la Constitution sur le droit européen ; gel des normes de construction pendant dix ans ; autorité indépendante de contrôle des normes avec droit de veto ; interdiction de la surtransposition par loi organique ; contrôle de l'immigration porté de 1,6 à environ 4 Md€ par an, centre de retour en Afrique de l'Est pour Mayotte sous 100 jours ; entrées d'étudiants étrangers divisées par deux",
+   "detail": "Relevé par Toute l'Europe le 4 décembre 2026 : programme encore en cours de rédaction. Il propose aussi une dérogation de trois ans au RGPD et à l'AI Act pour des projets stratégiques et la préférence européenne dans les achats de défense fondés sur l'IA.",
+   "chiffres": "1,6 → 4 Md€ par an ; 100 jours",
+   "sources": [
+    "tle-ret-eur"
+   ],
+   "fiabilite": "presse",
+   "simulable": false,
+   "divergence": null
   }
  ],
- "verifie_le": "2026-12-03"
+ "verifie_le": "2026-12-08"
 }

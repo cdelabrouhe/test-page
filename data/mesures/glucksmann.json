@@ -1,6 +1,6 @@
 {
  "candidat": "glucksmann",
- "etat_programme": "Programme en cours de publication par Place publique (« Acte I », livrets thématiques) ; la plupart des mesures ci-dessous sont relevées dans des synthèses non officielles et des déclarations datées.",
+ "etat_programme": "Programme en cours de publication par Place publique (« Acte I », livrets thématiques) ; la plupart des mesures ci-dessous sont relevées dans des synthèses non officielles et des déclarations datées. Programme complet annoncé pour début 2027 (meeting du 6 décembre 2026).",
  "mesures": [
   {
    "id": "glu-smic",
@@ -24,11 +24,12 @@
    "id": "glu-csg",
    "theme": "travail",
    "intitule": "Baisser la CSG sur les salaires et la rendre progressive",
-   "detail": "Gain annoncé : 86 € au SMIC et 100 € pour 2 000 €/mois ; financé par une taxation accrue des hauts patrimoines et des grands héritages.",
+   "detail": "Gain annoncé : 86 € au SMIC et 100 € pour 2 000 €/mois ; financé par une taxation accrue des hauts patrimoines et des grands héritages. Au meeting du 6 décembre : hausse de salaire de 85 à 150 € par mois pour les salariés sous 4 000 € nets (Public Sénat) ; le lien avec la CSG progressive n'est pas précisé.",
    "chiffres": "+86 € au SMIC",
    "sources": [
     "wikiglu",
-    "lhemicycle-glu"
+    "lhemicycle-glu",
+    "ps-glu-meeting"
    ],
    "fiabilite": "recensement_tiers",
    "simulable": true,
@@ -178,14 +179,41 @@
    "id": "glu-eur",
    "theme": "europe",
    "intitule": "« Buy European Act » réservant les marchés publics aux produits européens ; taxation européenne des superprofits ; impôt européen sur les grandes fortunes",
-   "detail": null,
-   "chiffres": null,
+   "detail": "Au-delà du « Buy European Act » : emprunt européen de 500 Md€ pour la défense (tribune de février 2025, à confirmer pour 2027), 210 Md€ d'avoirs russes gelés pour l'Ukraine (veto belge actuel), taxe européenne sur les superprofits pétroliers et gaziers (sans taux), plafonnement des aides de la PAC par exploitation, vote à la majorité au Conseil. « État d'urgence industriel » face à la Chine annoncé en juin et repris le 6 décembre. Relevé par Toute l'Europe le 8 décembre ; programme 2027 non publié.",
+   "chiffres": "500 Md€ (emprunt défense) ; 210 Md€ (avoirs russes)",
    "sources": [
-    "wikiglu"
+    "wikiglu",
+    "tle-glu-eur"
    ],
    "fiabilite": "recensement_tiers",
    "simulable": false
+  },
+  {
+   "id": "glu-inst",
+   "theme": "institutions",
+   "intitule": "Supprimer le 49.3 ; scrutin proportionnel aux législatives ; dissolution de l'Assemblée après l'élection ; loi pluriannuelle des finances locales",
+   "detail": "Annoncé au meeting du 6 décembre 2026 à Paris, d'après Public Sénat.",
+   "chiffres": null,
+   "sources": [
+    "ps-glu-meeting"
+   ],
+   "fiabilite": "presse",
+   "simulable": false,
+   "divergence": "La dissolution est rapportée par l'article comme son plan, sans citation directe ; le programme complet n'est pas publié."
+  },
+  {
+   "id": "glu-ia",
+   "theme": "autres",
+   "intitule": "Étendre l'assiette de financement du modèle social à l'IA et aux robots ; « plan Gutenberg » pour une IA européenne ; refus d'utiliser l'IA pour supprimer des postes de fonctionnaires",
+   "detail": "Débat BFMTV du 4 décembre 2026. Ni taux ni assiette précisés. Plan européen possible avec les pays volontaires si les 27 sont bloqués.",
+   "chiffres": null,
+   "sources": [
+    "lcp-ia-debat"
+   ],
+   "fiabilite": "presse",
+   "simulable": false,
+   "divergence": null
   }
  ],
- "verifie_le": "2026-12-03"
+ "verifie_le": "2026-12-08"
 }

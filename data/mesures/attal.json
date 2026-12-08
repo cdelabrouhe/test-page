@@ -272,14 +272,29 @@
    "id": "attal-ia",
    "theme": "autres",
    "intitule": "Plan « France 2040 » : 200 Md€ pour l'intelligence artificielle ; former tous les salariés à l'IA d'ici 2030",
-   "detail": null,
+   "detail": "Au débat du 4 décembre, il s'oppose à une « surtaxation » de l'IA, qui ralentirait son adoption.",
    "chiffres": "200 Md€",
    "sources": [
-    "attal-prog"
+    "attal-prog",
+    "lcp-ia-debat"
    ],
    "fiabilite": "programme_officiel",
    "simulable": false
+  },
+  {
+   "id": "attal-eur",
+   "theme": "europe",
+   "intitule": "Europe : 12 projets stratégiques d'investissement communs (IA, espace, santé, décarbonation) ; droits de douane ciblés sur les produits chinois vendus à perte ; contrôle renforcé des investissements chinois ; préférence européenne dans les marchés publics",
+   "detail": "Relevé par Toute l'Europe (3 décembre 2026) à partir du programme de campagne ; site officiel non consulté. Noyau de pays volontaires (« États-Unis d'Europe »). Au débat du 4 décembre, il demande un « vrai marché européen » et une préférence européenne dans les marchés publics.",
+   "chiffres": "12 projets",
+   "sources": [
+    "tle-attal-eur",
+    "lcp-ia-debat"
+   ],
+   "fiabilite": "presse",
+   "simulable": false,
+   "divergence": null
   }
  ],
- "verifie_le": "2026-12-03"
+ "verifie_le": "2026-12-08"
 }

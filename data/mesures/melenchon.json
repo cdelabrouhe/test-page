@@ -326,7 +326,20 @@
    ],
    "fiabilite": "presse",
    "simulable": false
+  },
+  {
+   "id": "mel-vote16",
+   "theme": "institutions",
+   "intitule": "Abaisser le droit de vote de 18 à 16 ans",
+   "detail": "Proposition de loi LFI « sur le point d'être déposée », rapportée par Euronews d'après Le Parisien le 4 décembre 2026, sans date de dépôt. Défendue depuis 2022 ; inscription dans la Constitution souhaitée.",
+   "chiffres": null,
+   "sources": [
+    "euronews-lfi-16"
+   ],
+   "fiabilite": "presse",
+   "simulable": false,
+   "divergence": "Mesure non retrouvée dans le relevé de « L'Avenir en commun » de cette fiche."
   }
  ],
- "verifie_le": "2026-12-03"
+ "verifie_le": "2026-12-08"
 }

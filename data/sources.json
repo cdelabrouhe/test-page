@@ -1370,5 +1370,47 @@
   "media": "LCP",
   "date": "2026-11-20",
   "url": "https://lcp.fr/actualites/presidentielle-2027-que-retenir-des-258-propositions-du-programme-de-dominique-de"
+ },
+ {
+  "id": "lcp-ia-debat",
+  "titre": "Intelligence artificielle : fonction publique, modèle social, Europe... ce qu'il faut retenir du débat présidentiel sur l'IA",
+  "media": "LCP",
+  "date": "2026-12-04",
+  "url": "https://lcp.fr/actualites/intelligence-artificielle-fonction-publique-modele-social-europe-ce-qu-il-faut-retenir"
+ },
+ {
+  "id": "tle-attal-eur",
+  "titre": "Programmes de la présidentielle 2027 : l'Europe souveraine dans le programme de Gabriel Attal",
+  "media": "Toute l'Europe",
+  "date": "2026-12-03",
+  "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-souveraine-dans-le-programme-de-gabriel-attal/"
+ },
+ {
+  "id": "tle-ret-eur",
+  "titre": "Présidentielle 2027 : l'Europe des États dans le programme de Bruno Retailleau",
+  "media": "Toute l'Europe",
+  "date": "2026-12-04",
+  "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-l-europe-des-etats-dans-le-programme-de-bruno-retailleau/"
+ },
+ {
+  "id": "tle-glu-eur",
+  "titre": "Programmes de la présidentielle 2027 : l'Europe puissante de Raphaël Glucksmann",
+  "media": "Toute l'Europe",
+  "date": "2026-12-08",
+  "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-puissante-de-raphael-glucksmann/"
+ },
+ {
+  "id": "ps-glu-meeting",
+  "titre": "« Jupiter c'est fini, place au collectif ! » : très offensif, Raphaël Glucksmann réussit son premier grand meeting de campagne",
+  "media": "Public Sénat",
+  "date": "2026-12-06",
+  "url": "https://www.publicsenat.fr/actualites/politique/jupiter-cest-fini-place-au-collectif-tres-offensif-raphael-glucksmann-reussit-son-premier-grand-meeting-de-campagne"
+ },
+ {
+  "id": "euronews-lfi-16",
+  "titre": "La France insoumise va déposer une proposition de loi pour abaisser le droit de vote à 16 ans",
+  "media": "Euronews",
+  "date": "2026-12-04",
+  "url": "https://fr.euronews.com/2026/12/04/la-france-insoumise-va-deposer-une-proposition-de-loi-pour-abaisser-le-droit-de-vote-a-16-"
  }
 ]
